@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FB7299"
+        android:pathData="M24,0 L84,0 Q108,0 108,24 L108,84 Q108,108 84,108 L24,108 Q0,108 0,84 L0,24 Q0,0 24,0 Z" />
+    <!-- Antennas -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M34,26 L44,36 M74,26 L64,36" />
+    <!-- TV body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,36 L78,36 Q84,36 84,42 L84,72 Q84,78 78,78 L30,78 Q24,78 24,72 L24,42 Q24,36 30,36 Z" />
+    <!-- Inner screen -->
+    <path
+        android:fillColor="#FB7299"
+        android:pathData="M32,42 L76,42 Q78,42 78,44 L78,70 Q78,72 76,72 L32,72 Q30,72 30,70 L30,44 Q30,42 32,42 Z" />
+    <!-- Play / Pulse mark -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M46,48 L66,57 L46,66 Z" />
+</vector>
